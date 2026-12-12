@@ -17,6 +17,7 @@ import { OfflineIndicator, PWAInstallBanner } from './components/PWAInstallPromp
 import { UnfinishedOrderReminder } from './components/UnfinishedOrderReminder';
 import { InvisibleOnboardingDaemon } from './components/InvisibleOnboardingDaemon';
 import { TrackingPixelsManager } from './components/TrackingPixelsManager';
+import { Analytics } from '@vercel/analytics/react';
 import { StoreProvider } from './context/StoreContext';
 import { I18nProvider, stripLocalePrefix, useI18n } from './i18n/I18nContext';
 import { HomePage } from './pages/HomePage';
@@ -828,6 +829,7 @@ export default function App() {
             <AppLayout />
           </StoreProvider>
         </I18nProvider>
+        <Analytics />
       </BrowserRouter>
     </AppErrorBoundary>
   );
